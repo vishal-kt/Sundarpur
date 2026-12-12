@@ -1,0 +1,6 @@
+{
+  "name": "Sundarpur — Village Ride",
+  "description": "Open-world 3D Indian countryside bicycle exploration game built procedurally with Three.js in a single offline HTML file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
